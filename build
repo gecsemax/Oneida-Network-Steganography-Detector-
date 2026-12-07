@@ -1,1 +1,0 @@
-gcc -O2 -std=c11 -Wall -Wextra -o oneida oneida_v42.c -lpcap -lm -lpthread
