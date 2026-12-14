@@ -1,4 +1,4 @@
-![Oneida Banner](assets/oneida-banner.png)
+![Oneida Banner](oneida-banner.png)
 
 # stegdetect
 
